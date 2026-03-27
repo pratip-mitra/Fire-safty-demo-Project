@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Product - SALUS Fire & Safety</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+/* HEADER */
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+background:#000;
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+box-shadow:0 3px 10px rgba(0,0,0,0.5);
+}
+
+header h2{
+color:white;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:600;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#ff3c00;
+}
+
+/* HERO */
+.hero{
+background:url("https://th.bing.com/th/id/OIP.kgdq7QttUAe7Yn0ounB3igHaE4?w=249&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3") center/cover no-repeat;
+min-height:100vh;
+padding-top:120px;
+}
+
+.overlay{
+background:rgba(0,0,0,0.75);
+padding:40px 20px 60px;
+}
+
+/* TITLE */
+.title{
+text-align:center;
+color:white;
+margin-bottom:40px;
+}
+
+.title h1{
+font-size:42px;
+}
+
+/* LIST STYLE */
+.accordion{
+max-width:1100px;
+margin:auto;
+}
+
+.accordion-item{
+background:rgba(255,255,255,0.08);
+border:1px solid rgba(255,255,255,0.2);
+border-radius:8px;
+margin-bottom:15px;
+overflow:hidden;
+backdrop-filter:blur(6px);
+transition:0.3s;
+}
+
+.accordion-item:hover{
+transform:translateY(-3px);
+box-shadow:0 8px 20px rgba(0,0,0,0.4);
+}
+
+.accordion-header{
+padding:18px 20px;
+cursor:pointer;
+font-weight:bold;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.accordion-header:hover{
+background:rgba(255,60,0,0.7);
+}
+
+/* Arrow */
+.arrow{
+font-size:22px;
+transition:0.3s;
+}
+
+.accordion-item.active .arrow{
+transform:rotate(90deg);
+}
+
+.accordion-content{
+display:none;
+padding:20px;
+background:rgba(255,255,255,0.95);
+}
+
+.product-layout{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+align-items:center;
+}
+
+.product-layout img{
+width:220px;
+border-radius:8px;
+transition:0.3s;
+}
+
+.product-layout img:hover{
+transform:scale(1.08);
+}
+
+/* FOOTER */
+footer{
+background:url("https://th.bing.com/th/id/OIP.XrxDAxeauJjTfWigtpyvlAHaEK?w=248&h=150&c=6&o=7&dpr=1.3&pid=1.7&rm=3") center/cover no-repeat;
+color:white;
+margin-top:40px;
+}
+
+.footer-overlay{
+background:rgba(0,0,0,0.85);
+padding:40px;
+}
+
+.footer-content{
+max-width:1100px;
+margin:auto;
+line-height:1.7;
+}
+
+.copy{
+text-align:center;
+margin-top:20px;
+border-top:1px solid rgba(255,255,255,0.3);
+padding-top:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>Mitra Fire Safety Solutions</h2>
+<nav>
+<a href="Home.html">Home</a>
+<a href="vision.html">Our Vision</a>
+<a href="Client.html">Our Client</a>
+<a href="#">Work Order</a>
+<a href="Products.html">Our Product</a>
+<a href="#">Certification</a>
+<a href="ContactUS.html">Contact Us</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="overlay">
+
+<div class="title">
+<h1>Our Product</h1>
+</div>
+
+<div class="accordion">
+
+<!-- 1 -->
+<div class="accordion-item">
+<div class="accordion-header">1. FIRE HYDRANT SYSTEM <span class="arrow">›</span></div>
+<div class="accordion-content">
+<div class="product-layout">
+<p>Fire hydrant systems provide a reliable water supply for firefighting operations.</p>
+<img src="https://www.qmecpng.com/images/2018/05/07/fire-sprinkler-systems_sm.jpg">
+</div>
+</div>
+</div>
+
+<!-- 2 -->
+<div class="accordion-item">
+<div class="accordion-header">2. HYDRANT <span class="arrow">›</span></div>
+<div class="accordion-content">
+<div class="product-layout">
+<p>Hydrants provide quick access to water during emergencies.</p>
+<img src="https://img.freepik.com/premium-photo/urban-fire-safety-role-city-fire-hydrants-emergency-response-concept-fire-hydrant-maintenance-fire-prevention-strategies-emergency-response-planning-city-infrastructure-management_918839-358008.jpg">
+<img src="https://tataandhoward.com/wp-content/uploads/2013/12/hydrant1.jpg">
+</div>
+</div>
+</div>
+
+<!-- 3 -->
+<div class="accordion-item">
+<div class="accordion-header">3. HOSE BOX <span class="arrow">›</span></div>
+<div class="accordion-content">
+<div class="product-layout">
+<p>Hose boxes safely store fire hoses for quick use.</p>
+<img src="https://lntsufin.com/storage/mediafiles/catalog/live/16747-4178/original/16747-4178_image_0.jpg">
+<img src="https://5.imimg.com/data5/SELLER/Default/2021/2/RV/MV/DF/10041840/new-product-500x500.jpeg">
+</div>
+</div>
+</div>
+
+<!-- 4 -->
+<div class="accordion-item">
+<div class="accordion-header">4. HOSE REEL <span class="arrow">›</span></div>
+<div class="accordion-content">
+<div class="product-layout">
+<p>Hose reels allow quick firefighting response.</p>
+<img src="https://4.imimg.com/data4/RA/CN/MY-755295/fire-hose-reel-for-fire-brigade-500x500.jpg">
+<img src="https://reeltech.com.au/wp-content/uploads/2018/11/fireDogHoseReel-Fireprotection-1.png">
+</div>
+</div>
+</div>
+
+<!-- 5 -->
+<div class="accordion-item">
+<div class="accordion-header">5. FIRE INLET <span class="arrow">›</span></div>
+<div class="accordion-content">
+<div class="product-layout">
+<p>Fire inlet systems allow firefighters to supply water externally.</p>
+<img src="https://www.fire-coupling.com/Uploads/pro/Two-Way-Fire-Inlet-Aluminum-Dividing-Water-Breeching.101.3-1.jpg">
+<img src="https://tridentfiresafety.com/wp-content/uploads/2025/02/Breaching-Inlet-System-1.webp">
+</div>
+</div>
+</div>
+
+<!-- 6 -->
+<div class="accordion-item">
+<div class="accordion-header">6. FIRE DETECTION SYSTEM <span class="arrow">›</span></div>
+<div class="accordion-content">
+<div class="product-layout">
+<p>Detects fire hazards early to prevent damage.</p>
+<img src="https://www.vstorm.co.za/wp-content/uploads/2021/01/Fire-detection.jpg">
+</div>
+</div>
+</div>
+
+<!-- 7 -->
+<div class="accordion-item">
+<div class="accordion-header">7. SMOKE DETECTOR <span class="arrow">›</span></div>
+<div class="accordion-content">
+<div class="product-layout">
+<p>Smoke detectors identify smoke and trigger alarms.</p>
+<img src="https://image.makewebeasy.net/makeweb/m_1920x0/QZUUl1hEp/Conventional/SNC_300_S2_1_.png">
+</div>
+</div>
+</div>
+
+<!-- 8 -->
+<div class="accordion-item">
+<div class="accordion-header">8. FIRE ALARM PANEL <span class="arrow">›</span></div>
+<div class="accordion-content">
+<div class="product-layout">
+<p>Central control unit for fire alarm systems.</p>
+<img src="https://sc01.alicdn.com/kf/A2e94d537014f45bebae4c6bcad56c5bc3.png">
+</div>
+</div>
+</div>
+
+<!-- 9 -->
+<div class="accordion-item">
+<div class="accordion-header">9. MCP <span class="arrow">›</span></div>
+<div class="accordion-content">
+<div class="product-layout">
+<p>Manual call points allow people to trigger alarms.</p>
+<img src="https://www.parkfield.co.uk/kac/MCP_upgrade.jpg">
+</div>
+</div>
+</div>
+
+<!-- 10 -->
+<div class="accordion-item">
+<div class="accordion-header">10. HOOTER <span class="arrow">›</span></div>
+<div class="accordion-content">
+<div class="product-layout">
+<p>Alarm hooters alert people during fire emergencies.</p>
+<img src="https://nra-cem.com/wp-content/uploads/2021/12/fire-alarm2.png">
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<footer>
+<div class="footer-overlay">
+<div class="footer-content">
+
+<h2>About Mitra</h2>
+
+<p>
+To day in the midst of many a product crowd, we are galloping ahead very fast in terms of quality products and services.
+</p>
+
+<p>
+Corporate Vision<br>
+Total customer satisfaction<br>
+Superior Product Technology<br>
+Competitive Pricing<br>
+High Quality Installations<br>
+Customer Training<br>
+Prompt After Sales Service.
+</p>
+
+<p>
+ Ambika Kalna, Burdwan, 713409<br>
+Office: +91 9749138662<br>
+Phone: +91 9749138662 / 9749138662<br>
+Manager: +91 9749138662<br>
+Email: mitrapratip1@gmail.com
+</p>
+</div>
+
+</div>
+
+<div class="footer-bottom">
+All Reserved Mitra | Developed By Pratip Mitra
+</div>
+
+</footer>
+
+</body>
+</html>
+
+<script>
+const items=document.querySelectorAll(".accordion-item");
+
+items.forEach(item=>{
+const header=item.querySelector(".accordion-header");
+
+header.addEventListener("click",()=>{
+item.classList.toggle("active");
+const content=item.querySelector(".accordion-content");
+
+content.style.display =
+content.style.display==="block" ? "none" : "block";
+});
+});
+</script>
+
+</body>
+</html>

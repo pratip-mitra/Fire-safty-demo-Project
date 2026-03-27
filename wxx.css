@@ -1,0 +1,216 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI', Arial, sans-serif;
+}
+
+body{
+background:
+linear-gradient(rgba(0,0,0,0.60), rgba(0,0,0,0.60)),
+url("https://png.pngtree.com/thumb_back/fh260/background/20240522/pngtree-a-lot-red-tank-of-fire-extinguishers-protection-and-security-concept-image_15675879.jpg");
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+min-height:100vh;
+color:white;
+}
+
+/* Navbar */
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 8%;
+background:#111;
+flex-wrap:wrap;
+}
+
+.logo{
+font-size:22px;
+font-weight:800;
+}
+
+/* Contact Info in navbar */
+.contact-info{
+display:flex;
+gap:25px;
+flex-wrap:wrap;
+align-items:center;
+}
+
+.info{
+display:flex;
+align-items:center;
+gap:6px;
+font-size:14px;
+}
+
+.info i{
+color:#ff4d4d;
+font-size:16px;
+}
+
+/* Page Layout */
+.login-page{
+display:flex;
+justify-content:space-between;
+align-items:center;
+min-height:85vh;
+padding:60px 10%;
+}
+
+/* Left Section */
+.left-section{
+max-width:500px;
+}
+
+.logo-img{
+width:140px;
+margin-bottom:30px;
+border-radius:12px;
+}
+
+/* Headings */
+.happening{
+font-size:48px;
+font-weight:900;
+margin-bottom:10px;
+}
+
+.join{
+font-size:24px;
+color:#ddd;
+}
+
+/* Login Container */
+.login-container{
+width:420px;
+padding:40px;
+border-radius:16px;
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(10px);
+border:1px solid rgba(255,255,255,0.3);
+box-shadow:0 10px 25px rgba(0,0,0,0.4);
+display:flex;
+flex-direction:column;
+gap:14px;
+}
+
+/* Buttons */
+.btn{
+display:flex;
+align-items:center;
+justify-content:center;
+text-decoration:none;
+padding:12px;
+border-radius:6px;
+font-weight:600;
+font-size:15px;
+cursor:pointer;
+}
+
+/* Salus Button */
+.salus-btn{
+background:#ff4d4d;
+color:white;
+}
+
+.salus-btn:hover{
+background:#e60000;
+}
+
+/* Google Button */
+.google-btn{
+background:white;
+color:black;
+gap:10px;
+}
+
+.google-btn img{
+width:18px;
+}
+
+/* Apple Button */
+.apple-btn{
+background:black;
+color:white;
+gap:10px;
+}
+
+.apple-btn img{
+width:18px;
+}
+
+/* Divider */
+.divider{
+text-align:center;
+margin:10px 0;
+}
+
+/* Create Account */
+.create-btn{
+background:white;
+color:black;
+border:2px solid white;
+}
+
+/* Terms */
+.terms{
+font-size:12px;
+color:#ddd;
+line-height:1.4;
+}
+
+/* Space */
+.space{
+height:10px;
+}
+
+/* Account Text */
+.account-text{
+font-size:14px;
+}
+
+/* Sign in */
+.signin-btn{
+background:#ff4d4d;
+color:white;
+}
+
+/* Help Button */
+.help-btn{
+background:white;
+color:black;
+border:2px solid white;
+}
+
+/* Footer */
+footer{
+background:black;
+text-align:center;
+padding:30px;
+margin-top:30px;
+font-size:14px;
+}
+
+/* Responsive */
+@media (max-width:900px){
+
+.login-page{
+flex-direction:column;
+text-align:center;
+gap:40px;
+}
+
+.login-container{
+width:100%;
+max-width:420px;
+}
+
+.contact-info{
+justify-content:center;
+gap:15px;
+}
+
+}

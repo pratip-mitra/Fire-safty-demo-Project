@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Create Account</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:url("https://img.freepik.com/premium-photo/man-using-fire-extinguisher-fighting-fire-closeup-photo_1071931-29158.jpg");
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+}
+
+/* Transparent Container */
+.container{
+width:420px;
+padding:40px;
+border-radius:16px;
+background:rgba(255, 255, 255, 0.15);
+backdrop-filter:blur(12px);
+border:1px solid rgba(255,255,255,0.3);
+box-shadow:0 15px 35px rgba(0,0,0,0.25);
+color:rgb(0, 0, 0);
+}
+
+/* Heading */
+h1{
+font-size:32px;
+text-align:center;
+margin-bottom:25px;
+font-weight:600;
+}
+
+/* Labels */
+label{
+display:block;
+margin-bottom:6px;
+font-size:14px;
+}
+
+/* Inputs */
+input{
+width:100%;
+padding:12px;
+border-radius:8px;
+border:1px solid rgba(255,255,255,0.4);
+background:rgba(255,255,255,0.2);
+color:rgb(4, 4, 4);
+font-size:14px;
+margin-bottom:16px;
+}
+
+input::placeholder{
+color:#050505;
+}
+
+input:focus{
+outline:none;
+border-color:#0071e3;
+box-shadow:0 0 0 2px rgba(0,113,227,0.2);
+}
+
+/* DOB Text */
+.dob-text{
+font-size:13px;
+color:#040404;
+margin-bottom:12px;
+}
+
+/* Submit Button */
+button{
+width:100%;
+padding:13px;
+background:#f7f1f1;
+border:none;
+border-radius:8px;
+color:rgb(9, 9, 9);
+font-size:15px;
+cursor:pointer;
+transition:0.2s;
+margin-top:10px;
+}
+
+button:hover{
+background:#fcfcfc;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Create Your Account</h1>
+
+<form>
+
+<label>Name</label>
+<input type="text" placeholder="Enter your name" required>
+
+<label>Email</label>
+<input type="email" placeholder="Enter your email" required>
+
+<br>
+
+<label>Date of birth</label>
+<p class="dob-text">
+Will not be shown publicly. Confirm your own age, even if this account is for a business, a pet, or something else.
+</p>
+
+<!-- Calendar Date Picker -->
+<input type="date" required>
+
+<button type="submit">Submit</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

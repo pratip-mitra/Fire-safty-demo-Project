@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fire Safety Login</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("https://img.freepik.com/premium-photo/man-using-fire-extinguisher-fighting-fire-closeup-photo_1071931-29158.jpg");
+
+    background-size:cover;
+    background-position:center;
+}
+
+.main{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.login-container{
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.3);
+    padding:50px;
+    width:420px;
+    border-radius:14px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.5);
+    text-align:center;
+    color:black;
+}
+
+.login-container h2{
+    margin-bottom:20px;
+    font-size:28px;
+}
+
+.fire-icon{
+    font-size:45px;
+    margin-bottom:10px;
+}
+
+.input-box{
+    margin-bottom:20px;
+    text-align:left;
+    position:relative;
+}
+
+.input-box label{
+    font-size:15px;
+}
+
+.input-box input{
+    width:100%;
+    padding:12px;
+    margin-top:6px;
+    border:1px solid rgba(255,255,255,0.4);
+    border-radius:6px;
+    outline:none;
+    background: rgba(255,255,255,0.2);
+    color:black;
+}
+
+.input-box input::placeholder{
+    color:black;
+}
+
+.eye-btn{
+    position:absolute;
+    right:12px;
+    top:40px;
+    cursor:pointer;
+}
+
+/* Anchor button style */
+.btn{
+    display:block;
+    width:100%;
+    padding:13px;
+    text-decoration:none;
+    text-align:center;
+    color:white;
+    font-size:16px;
+    border-radius:6px;
+    margin-top:10px;
+}
+
+/* Login Button */
+.login-btn{
+    background:#ff3b3b;
+}
+
+.login-btn:hover{
+    background:#cc2f2f;
+}
+
+/* Reset Button */
+.reset-btn{
+    background:#555;
+}
+
+.reset-btn:hover{
+    background:#333;
+}
+
+/* Create Account Button */
+.create-btn{
+    background:#0071e3;
+}
+
+.create-btn:hover{
+    background:#005bb5;
+}
+
+footer{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:15px;
+    font-size:14px;
+}
+
+@media(max-width:500px){
+    .login-container{
+        width:90%;
+        padding:35px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="main">
+    <div class="login-container">
+        <div class="fire-icon">🔥</div>
+        <h2>Mitra Fire Safety Solutions</h2>
+
+        <form>
+            <div class="input-box">
+                <label>Email</label>
+                <input type="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="input-box">
+                <label>Password</label>
+                <input type="password" id="password" placeholder="Enter your password" required>
+                <span class="eye-btn" onclick="togglePassword()">👁</span>
+            </div>
+        </form>
+
+        <!-- Anchor Buttons -->
+        <a href="Home.HTml" class="btn login-btn">Login</a>
+        <a href="#" class="btn reset-btn">Reset</a>
+        <a href="Home.HTml" class="btn create-btn">Create Account</a>
+
+    </div>
+</div>
+
+<footer>
+© 2026 Mitra Fire Safety Solutions  
+<br>
+Committed to your safety, dedicated to excellence.
+</footer>
+
+<script>
+function togglePassword() {
+    const password = document.getElementById("password");
+    password.type = password.type === "password" ? "text" : "password";
+}
+</script>
+
+</body>
+</html>
